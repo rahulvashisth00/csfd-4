@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link href="https://thumbs.dreamstime.com/b/student-avatar-illustration-user-profile-icon-youth-avatar-student-avatar-illustration-simple-cartoon-user-portrait-user-profile-276189214.jpg" rel="stylesheet">
+
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="content-section">
+        <h2 style="text-align: center;">About Me</h2>
+        <img src = image/image rahul.jpg.jpg alt="Profile Picture" width="150">     
+        <p style="text-align: center;">Hello! my name is rahul. I'm a Webd Development student learning how to use CSS.</p>
+    </section>
+
+    <hr>
+
+    <section id="skills" class="content-section">
+        <h2 style="text-align: center;">Technical Skills</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Skill</th>
+                <th>Tools Used</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>VS Code</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Chrome DevTools</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Node.js</td>
+            </tr>    
+        </table>
+    </section>
+
+    <hr>
+      
+    <section style="text-align: center;" id="projects" class="content-section">
+      <h style="text-align: center;"> My Projects</h> 
+      <style>
+        h {
+            color: rgb(89, 168, 97);
+            font-size: 40px;
+        }
+      </style>
+        <h2>projects 1</h2>
+        <tr>
+        <p style="text-align: center;"> we are working on a project:</p>
+        </tr>
+        <h2>project 2</h2>
+        <tr>
+        <p style="text-align: center;"> we are working on a project:</p>
+        </tr>
+    </section>
+
+    <hr>
+
+    <section id="contact" class="content-section">
+        <h2 style="text-align: center;">Contact Me</h2>
+        <form style="text-align: center;">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" placeholder="Type your message here..." required></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <button id="back-to-top">↑ Back to Top</button>
+
+    <footer>
+        <p>&copy; 2025 My second Portfolio</p>
+    </footer>
+    
+</body>
+</html>
